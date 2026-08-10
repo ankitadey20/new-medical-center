@@ -1,0 +1,39 @@
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-100 { transition-delay: 0.12s; }
+.delay-200 { transition-delay: 0.22s; }
+.delay-300 { transition-delay: 0.32s; }
+.delay-400 { transition-delay: 0.42s; }
+.delay-500 { transition-delay: 0.52s; }
+.delay-600 { transition-delay: 0.62s; }
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.88; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+.hero-glow {
+  animation: glowPulse 8s ease-in-out infinite;
+}
+
+.btn-primary:hover,
+.btn-panel:hover {
+  filter: saturate(1.08);
+}
+
+.service-card,
+.research-card,
+.stat-card,
+.contact-form,
+.panel-form {
+  will-change: transform, opacity;
+}
